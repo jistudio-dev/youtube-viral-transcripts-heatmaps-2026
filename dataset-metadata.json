@@ -1,0 +1,19 @@
+{
+  "title": "YouTube MP3, 1080p MP4, Transcripts & Heatmap Sample Dataset (2026)",
+  "id": "jistudiodev/youtube-viral-transcripts-heatmaps-2026",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "keywords": [
+    "youtube",
+    "youtube-transcript",
+    "youtube-mp3",
+    "youtube-1080p",
+    "rag",
+    "whisper",
+    "apify",
+    "jistudio"
+  ]
+}
